@@ -1,0 +1,1 @@
+var e=1,t=null;function n(t){e=t>0?t:1}function r(){return e}function i(e){t=e}function a(){return t===null?typeof window.matchMedia==`function`&&window.matchMedia(`(prefers-reduced-motion: reduce)`).matches:!t}var o=`cubic-bezier(0.22, 1, 0.36, 1)`,s=`cubic-bezier(0.65, 0, 0.35, 1)`;export{n as a,a as i,o as n,i as o,r,s as t};

@@ -1,0 +1,78 @@
+/* Plain, readable legal pages: work offline, follow the device's light/dark setting. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #666666;
+  --line: #e2e2e2;
+  --mark: #fff3b0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0b0b;
+    --fg: #ededed;
+    --muted: #9a9a9a;
+    --line: #262626;
+    --mark: #4a3f00;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: calc(20px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.back {
+  display: inline-block;
+  min-height: 44px;
+  padding: 10px 0;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 26px;
+  line-height: 1.25;
+  margin: 8px 0 4px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 28px 0 6px;
+}
+
+p,
+li {
+  overflow-wrap: anywhere;
+}
+
+.draft-note {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--mark);
+  font-size: 14px;
+}
+
+.en {
+  margin-top: 40px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.stand {
+  color: var(--muted);
+  font-size: 14px;
+}

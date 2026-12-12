@@ -1,0 +1,1 @@
+import{n as e}from"./clock-D69pUkja.js";import{a as t}from"./motion-a1-A8pAQ.js";function n(n){Object.assign(window,{__zr:{setNow(t){e(t?new Date(t):null),n.rerender()},getSave:()=>structuredClone(n.getSave()),setSave:e=>n.setSave(structuredClone(e)),reset:()=>n.reset(),speed:e=>t(e)}})}export{n as installDevHooks};

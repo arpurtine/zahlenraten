@@ -1,0 +1,1 @@
+var e=null,t=0;function n(){return e?new Date(e.getTime()+(Date.now()-t)):new Date}function r(n){e=n,t=Date.now()}export{r as n,n as t};
